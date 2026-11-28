@@ -17,19 +17,25 @@ const guides = [
           h: "Mountains and nature",
           p: [
             "The main draw is the landscape: forested slopes, rivers and mountain air that stay cooler than Baku in summer. Walks and short hikes are possible straight from many chalets.",
-            "Popular stops include the Yeddi Gözəl (Seven Beauties) waterfalls and Nohur Lake. Roads and trails change with the season, so check current conditions before you set out.",
+            "The Yeddi Gözəl (Seven Beauties) waterfalls take their name from a seven-step cascade and need a short climb, which is rewarded by the views and the cool air. Nohur Lake lies a few kilometres south-east of the town, surrounded by forest, with catamaran and boat rides and space for a picnic. Roads and trails change with the season, so check current conditions before you set out.",
           ],
         },
         {
           h: "Tufandag Mountain Resort",
           p: [
-            "Tufandag is the region's mountain resort, reached by cable car. It is a reason to visit in winter for skiing and in other seasons for the views and activities. Check the resort's own channels for current opening times and prices.",
+            "Tufandag is the region's mountain resort and is busy in every season. In winter you can ski on snow-covered slopes, and in spring and summer the cable car takes you up for fresh mountain air and wide views. The resort also has restaurants, cafés, hotels and entertainment, so it suits both sports fans and families. Check the resort's own channels for current opening times and prices.",
           ],
         },
         {
           h: "History",
           p: [
-            "Gabala is an ancient settlement. Its old name, Kabalaka, is linked to the capital of Caucasian Albania, and archaeological sites and a local museum tell that story.",
+            "Gabala is an ancient settlement. Its old name, Kabalaka, is linked to the capital of Caucasian Albania. Near Chukhur Gabala village, excavations of the ancient city, described as about 2,500 years old, have uncovered city walls, pottery and other objects. The village of Nic is the main home of the Udi people, who are regarded as descendants of the ancient Albanians, with old Albanian churches and Udi cuisine to try.",
+          ],
+        },
+        {
+          h: "Family fun and lavender",
+          p: [
+            "Gabaland is an open-air amusement park for families, with rides, water attractions, electronic games and a small zoo. In early summer, usually June and July, lavender fields near Gabala turn purple, a popular stop for photos and walks.",
           ],
         },
         {
@@ -53,19 +59,25 @@ const guides = [
           h: "Dağlar və təbiət",
           p: [
             "Əsas cazibə mənzərədir: meşəlik yamaclar, çaylar və yayda Bakıdan daha sərin dağ havası. Bir çox chalet-dən birbaşa gəzinti və qısa piyada marşrutlarına çıxmaq olur.",
-            "Məşhur məkanlara Yeddi Gözəl şəlaləsi və Nohur gölü daxildir. Yollar və cığırlar fəsillə dəyişir, ona görə yola çıxmazdan əvvəl cari vəziyyəti yoxlayın.",
+            "Yeddi Gözəl şəlaləsi adını yeddi pilləli şəlalədən alır və qısa dırmanış tələb edir, bunun əvəzində mənzərə və sərin hava gözləyir. Nohur gölü şəhərdən bir neçə kilometr cənub-şərqdə, meşə ilə əhatə olunub, orada katamaran və qayıq gəzintisi, sahildə piknik üçün yer var. Yollar və cığırlar fəsillə dəyişir, ona görə yola çıxmazdan əvvəl cari vəziyyəti yoxlayın.",
           ],
         },
         {
           h: "Tufandağ Dağ Kurort Kompleksi",
           p: [
-            "Tufandağ bölgənin dağ kurortudur və kabel yolu ilə çatılır. Qışda xizək, digər fəsillərdə isə mənzərə və aktivliklər üçün gəlirlər. Cari iş saatları və qiymətlər üçün kurortun öz kanallarına baxın.",
+            "Tufandağ bölgənin dağ kurortudur və hər fəsildə qonaq qəbul edir. Qışda qarlı yamaclarda xizək sürmək olur, yazda və yayda isə kabel yolu ilə dağa qalxıb təmiz hava və geniş mənzərədən zövq alırsınız. Kurortda restoran, kafe, otel və əyləncə də var, ona görə həm idman həvəskarları, həm də ailələr üçün uyğundur. Cari iş saatları və qiymətlər üçün kurortun öz kanallarına baxın.",
           ],
         },
         {
           h: "Tarix",
           p: [
-            "Qəbələ qədim yaşayış məskənidir. Köhnə adı Kabalaka Qafqaz Albaniyasının paytaxtı ilə əlaqələndirilir, arxeoloji abidələr və yerli muzey bu tarixi nəql edir.",
+            "Qəbələ qədim yaşayış məskənidir. Köhnə adı Kabalaka Qafqaz Albaniyasının paytaxtı ilə əlaqələndirilir. Çuxur Qəbələ kəndi yaxınlığında təxminən 2500 illik olduğu bildirilən qədim şəhərin qazıntıları şəhər divarlarını, saxsı qabları və digər əşyaları üzə çıxarıb. Nic kəndi qədim albanların davamçıları sayılan udilərin əsas yaşayış məskənidir, orada qədim alban kilsələri və udi mətbəxi var.",
+          ],
+        },
+        {
+          h: "Ailə əyləncəsi və lavanda",
+          p: [
+            "Qəbələnd ailələr üçün açıq hava əyləncə parkıdır: attraksionlar, su əyləncələri, elektron oyunlar və kiçik zoopark. Yayın əvvəlində, adətən iyun və iyul aylarında, Qəbələ yaxınlığında lavanda sahələri bənövşəyi rəngə bürünür, bu da şəkil çəkmək və gəzmək üçün məşhur dayanacaqdır.",
           ],
         },
         {
@@ -86,8 +98,6 @@ const guides = [
       metaTitle: "How to Choose a Villa or Chalet in Gabala | Area36",
       description:
         "Guests, bedrooms, pool type, parking and season: a short checklist for choosing the right villa or chalet for a stay in Gabala.",
-      intro:
-        "Gabala has many villas, and they differ more than the photos suggest. This checklist helps you pick a place that fits your group and the time of year.",
       sections: [
         {
           h: "1. Count guests and bedrooms honestly",
@@ -127,8 +137,6 @@ const guides = [
       metaTitle: "Qəbələdə Villa və Chalet Necə Seçilir | Area36",
       description:
         "Qonaq sayı, yataq otaqları, hovuz növü, dayanacaq və mövsüm: Qəbələdə istirahət üçün uyğun villa seçməyə qısa yoxlama siyahısı.",
-      intro:
-        "Qəbələdə çoxlu villa var və şəkillərdən göründüyündən daha fərqlidirlər. Bu siyahı qrupunuza və ilin vaxtına uyğun yer seçməyə kömək edir.",
       sections: [
         {
           h: "1. Qonaq və yataq otaqlarını düzgün sayın",
@@ -254,19 +262,25 @@ const ru = {
         h: "Горы и природа",
         p: [
           "Главное в Габале — природа: лесистые склоны, реки и горный воздух, летом более прохладный, чем в Баку. От многих шале можно сразу отправиться на прогулку или небольшой поход.",
-          "Среди популярных мест — водопады Йеди Гёзель («Семь красавиц») и озеро Нохур. Дороги и тропы зависят от сезона, поэтому перед выездом уточняйте их состояние.",
+          "Водопады Йеди Гёзель («Семь красавиц») названы по семиступенчатому каскаду, к ним нужно немного подняться, и за это вознаграждают виды и прохлада. Озеро Нохур находится в нескольких километрах к юго-востоку от города, окружено лесом, на нём можно покататься на катамаране или лодке, а на берегу есть место для пикника. Дороги и тропы зависят от сезона, поэтому перед выездом уточняйте их состояние.",
         ],
       },
       {
         h: "Горнолыжный курорт Туфандаг",
         p: [
-          "Туфандаг — горный курорт региона, на который поднимается канатная дорога. Зимой сюда приезжают кататься на лыжах, в остальные сезоны — ради видов и активного отдыха. Актуальные часы работы и цены смотрите на официальных ресурсах курорта.",
+          "Туфандаг — горный курорт региона, который принимает гостей в любое время года. Зимой здесь катаются на лыжах по заснеженным склонам, а весной и летом канатная дорога поднимает к свежему горному воздуху и широким видам. На курорте также есть рестораны, кафе, отели и развлечения, поэтому он подойдёт и любителям спорта, и семьям. Актуальные часы работы и цены смотрите на официальных ресурсах курорта.",
         ],
       },
       {
         h: "История",
         p: [
-          "Габала — древнее поселение. Её старое название, Кабалака, связывают со столицей Кавказской Албании, а об этой истории рассказывают археологические памятники и местный музей.",
+          "Габала — древнее поселение. Её старое название, Кабалака, связывают со столицей Кавказской Албании. Возле села Чухур-Габала раскопки древнего города, возраст которого оценивают примерно в 2500 лет, открыли городские стены, керамику и другие предметы. Село Ниж — главное село удин, которых считают потомками древних албан, там можно увидеть старые албанские церкви и попробовать удинскую кухню.",
+        ],
+      },
+      {
+        h: "Семейные развлечения и лаванда",
+        p: [
+          "Габаланд — парк развлечений под открытым небом для семей: аттракционы, водные развлечения, электронные игры и небольшой зоопарк. В начале лета, обычно в июне и июле, лавандовые поля около Габалы становятся фиолетовыми — это популярное место для фотографий и прогулок.",
         ],
       },
       {
@@ -283,8 +297,6 @@ const ru = {
     metaTitle: "Как выбрать виллу или шале в Габале | Area36",
     description:
       "Гости, спальни, тип бассейна, парковка и сезон: короткий чек-лист для выбора подходящей виллы или шале для отдыха в Габале.",
-    intro:
-      "В Габале много вилл, и они отличаются друг от друга сильнее, чем кажется по фотографиям. Этот чек-лист поможет выбрать место, которое подойдёт вашей компании и времени года.",
     sections: [
       {
         h: "1. Честно посчитайте гостей и спальни",
@@ -366,10 +378,10 @@ guides.push(
     slug: "where-to-relax-in-azerbaijan",
     homes: ["area36-royal-chalet", "area36-family-chalet", "area36-luxury-chalet"],
     en: {
-      title: "Where to Relax in Azerbaijan: Mountains, Old Towns and the Sea",
+      title: "Where to Relax in Azerbaijan: Mountains, Villages and the Sea",
       metaTitle: "Where to Relax in Azerbaijan: Best Places | Area36",
       description:
-        "Gabala, Sheki, Guba, Ismayilli and Lankaran compared: where to relax in Azerbaijan, who each place suits best and how to choose.",
+        "Gabala, Guba, Ismayilli and Lankaran compared: where to relax in Azerbaijan, who each place suits best and how to choose.",
       intro:
         "Azerbaijan is small enough to explore by road, yet varied enough that the right region depends on what kind of holiday you want. This is a plain comparison of the places most visitors consider, so you can decide before you book.",
       sections: [
@@ -381,10 +393,9 @@ guides.push(
           ],
         },
         {
-          h: "Old towns and culture: Sheki and Ismayilli villages",
+          h: "Craft villages: Lahij and Basqal in Ismayilli",
           p: [
-            "Sheki is known for the Palace of the Sheki Khans and its old streets, and is a good fit for a culture-focused trip. Villages in the Ismayilli area such as Lahij and Basqal are known for traditional crafts.",
-            "Sheki is often combined with Gabala in one trip, since the two districts border each other.",
+            "Villages in the Ismayilli area such as Lahij and Basqal are known for traditional crafts and suit a quieter, more cultural stop. They sit in the neighbouring district to Gabala, so they are easy to add to a stay there.",
           ],
         },
         {
@@ -402,7 +413,7 @@ guides.push(
         {
           h: "How to choose",
           p: [
-            "Choose mountains and forest (Gabala) for cooler summers, pools, family stays and year-round trips. Choose Sheki for history and culture. Choose the coast for beach days in the warm months. If you are travelling with a large family or a group, the number of bedrooms and the type of house matter more than the exact town.",
+            "Choose mountains and forest (Gabala) for cooler summers, pools, family stays and year-round trips. Choose the Ismayilli villages for crafts and a quieter pace. Choose the coast for beach days in the warm months. If you are travelling with a large family or a group, the number of bedrooms and the type of house matter more than the exact town.",
             "Area36's homes are in Gabala. Each home page shows live availability and the price for your dates.",
           ],
         },
@@ -410,10 +421,10 @@ guides.push(
       cta: "See our homes in Gabala",
     },
     az: {
-      title: "Azərbaycanda harada dincəlmək olar: dağlar, qədim şəhərlər və dəniz",
+      title: "Azərbaycanda harada dincəlmək olar: dağlar, kəndlər və dəniz",
       metaTitle: "Azərbaycanda Harada Dincəlmək Olar | Area36 Bələdçi",
       description:
-        "Qəbələ, Şəki, Quba, İsmayıllı və Lənkəran müqayisəsi: Azərbaycanda harada dincəlmək, hər yer kimə uyğundur və necə seçmək olar.",
+        "Qəbələ, Quba, İsmayıllı və Lənkəran müqayisəsi: Azərbaycanda harada dincəlmək, hər yer kimə uyğundur və necə seçmək olar.",
       intro:
         "Azərbaycan yolla gəzmək üçün kifayət qədər kiçikdir, amma elə müxtəlifdir ki, düzgün bölgə istədiyiniz istirahətdən asılıdır. Bu, əksər qonaqların nəzərdən keçirdiyi yerlərin sadə müqayisəsidir, rezervasiyadan əvvəl qərar verməyə kömək edir.",
       sections: [
@@ -425,10 +436,9 @@ guides.push(
           ],
         },
         {
-          h: "Qədim şəhərlər və mədəniyyət: Şəki və İsmayıllı kəndləri",
+          h: "Sənətkarlıq kəndləri: İsmayıllıda Lahıc və Basqal",
           p: [
-            "Şəki Şəki Xan Sarayı və köhnə küçələri ilə tanınır, mədəni səfər üçün uyğundur. İsmayıllı ərazisindəki Lahıc və Basqal kimi kəndlər ənənəvi sənətkarlığı ilə məşhurdur.",
-            "Şəki tez-tez Qəbələ ilə bir səfərdə birləşdirilir, çünki bu iki rayon bir-biri ilə həmsərhəddir.",
+            "İsmayıllı ərazisindəki Lahıc və Basqal kimi kəndlər ənənəvi sənətkarlığı ilə tanınır, daha sakit və mədəni dayanacaq üçün uyğundur. Onlar Qəbələnin qonşu rayonundadır, ona görə orada qalarkən səfərə əlavə etmək asandır.",
           ],
         },
         {
@@ -446,7 +456,7 @@ guides.push(
         {
           h: "Necə seçmək olar",
           p: [
-            "Daha sərin yay, hovuz, ailə istirahəti və il boyu səfərlər üçün dağ və meşə (Qəbələ) seçin. Tarix və mədəniyyət üçün Şəki, isti aylarda çimərlik üçün sahil bölgəsi seçin. Böyük ailə və ya qrupla gedirsinizsə, dəqiq şəhərdən çox yataq otaqlarının sayı və evin növü vacibdir.",
+            "Daha sərin yay, hovuz, ailə istirahəti və il boyu səfərlər üçün dağ və meşə (Qəbələ) seçin. Sənətkarlıq və daha sakit ritm üçün İsmayıllı kəndlərini, isti aylarda çimərlik üçün sahil bölgəsi seçin. Böyük ailə və ya qrupla gedirsinizsə, dəqiq şəhərdən çox yataq otaqlarının sayı və evin növü vacibdir.",
             "Area36-nın evləri Qəbələdədir. Hər ev səhifəsində seçdiyiniz tarixlər üçün canlı boş günlər və qiymət göstərilir.",
           ],
         },
@@ -454,10 +464,10 @@ guides.push(
       cta: "Qəbələdəki evlərimizə baxın",
     },
     ru: {
-      title: "Где отдохнуть в Азербайджане: горы, старинные города и море",
+      title: "Где отдохнуть в Азербайджане: горы, сёла и море",
       metaTitle: "Где отдохнуть в Азербайджане: лучшие места | Area36",
       description:
-        "Габала, Шеки, Губа, Исмаиллы и Ленкорань: сравнение мест для отдыха в Азербайджане, кому что подходит и как выбрать.",
+        "Габала, Губа, Исмаиллы и Ленкорань: сравнение мест для отдыха в Азербайджане, кому что подходит и как выбрать.",
       intro:
         "Азербайджан достаточно небольшой, чтобы объезжать его на машине, но настолько разнообразный, что подходящий регион зависит от того, какой отпуск вы хотите. Это простое сравнение мест, которые чаще всего рассматривают туристы, чтобы вы могли определиться до бронирования.",
       sections: [
@@ -469,10 +479,9 @@ guides.push(
           ],
         },
         {
-          h: "Старинные города и культура: Шеки и сёла Исмаиллы",
+          h: "Ремесленные сёла: Лахидж и Басгал в Исмаиллы",
           p: [
-            "Шеки известен Дворцом шекинских ханов и старыми улицами и хорошо подходит для культурной поездки. Сёла Исмаиллинского района, такие как Лахидж и Басгал, известны традиционными ремёслами.",
-            "Шеки часто совмещают с Габалой в одной поездке: эти два района граничат друг с другом.",
+            "Сёла Исмаиллинского района, такие как Лахидж и Басгал, известны традиционными ремёслами и подойдут для более спокойной, культурной остановки. Они находятся в соседнем с Габалой районе, поэтому их легко добавить к отдыху там.",
           ],
         },
         {
@@ -490,7 +499,7 @@ guides.push(
         {
           h: "Как выбрать",
           p: [
-            "Горы и лес (Габала) выбирайте ради прохладного лета, бассейна, семейного отдыха и поездок в любое время года. Шеки — ради истории и культуры. Побережье — ради пляжных дней в тёплые месяцы. Если вы едете большой семьёй или компанией, число спален и тип дома важнее, чем конкретный город.",
+            "Горы и лес (Габала) выбирайте ради прохладного лета, бассейна, семейного отдыха и поездок в любое время года. Сёла Исмаиллы — ради ремёсел и более спокойного ритма. Побережье — ради пляжных дней в тёплые месяцы. Если вы едете большой семьёй или компанией, число спален и тип дома важнее, чем конкретный город.",
             "Дома Area36 находятся в Габале. На странице каждого дома показаны актуальные свободные даты и цена на выбранный период.",
           ],
         },
@@ -513,7 +522,7 @@ guides.push(
         {
           h: "Summer: pools and cooler mountain air",
           p: [
-            "Summer is the high season. Mountain air is usually cooler than in Baku and the lowlands, and outdoor pools, gardens and barbecue evenings are at their best. Book early for popular dates and weekends.",
+            "Summer is the high season. Mountain air is usually cooler than in Baku and the lowlands, and outdoor pools, gardens and barbecue evenings are at their best. Book early for popular dates and weekends. Early summer, usually June and July, is also when the lavender fields near Gabala bloom.",
           ],
         },
         {
@@ -554,7 +563,7 @@ guides.push(
         {
           h: "Yay: hovuz və sərin dağ havası",
           p: [
-            "Yay əsas mövsümdür. Dağ havası adətən Bakı və düzənliklərdən sərin olur, açıq hovuz, bağ və barbekü axşamları ən yaxşı vaxtındadır. Məşhur tarixlər və həftəsonları üçün əvvəlcədən rezerv edin.",
+            "Yay əsas mövsümdür. Dağ havası adətən Bakı və düzənliklərdən sərin olur, açıq hovuz, bağ və barbekü axşamları ən yaxşı vaxtındadır. Məşhur tarixlər və həftəsonları üçün əvvəlcədən rezerv edin. Yayın əvvəli, adətən iyun və iyul, Qəbələ yaxınlığında lavanda sahələrinin açdığı vaxtdır.",
           ],
         },
         {
@@ -595,7 +604,7 @@ guides.push(
         {
           h: "Лето: бассейны и прохладный горный воздух",
           p: [
-            "Лето — высокий сезон. Горный воздух обычно прохладнее, чем в Баку и на равнине, а открытые бассейны, сады и вечера у барбекю в лучшей форме. Популярные даты и выходные лучше бронировать заранее.",
+            "Лето — высокий сезон. Горный воздух обычно прохладнее, чем в Баку и на равнине, а открытые бассейны, сады и вечера у барбекю в лучшей форме. Популярные даты и выходные лучше бронировать заранее. Начало лета, обычно июнь и июль, — это ещё и время цветения лавандовых полей около Габалы.",
           ],
         },
         {
@@ -853,6 +862,587 @@ guides.push(
         },
       ],
       cta: "Дома для больших компаний",
+    },
+  },
+
+  {
+    slug: "day-trips-from-gabala",
+    en: {
+      title: "Day Trips from Gabala: Waterfalls, Nohur Lake and Tufandag",
+      metaTitle: "Day Trips from Gabala, Azerbaijan | Area36 Guide",
+      description:
+        "Waterfalls, a lake, a mountain resort and craft villages: ideas for day trips from your chalet in Gabala and how to plan them.",
+      intro:
+        "Staying in a private chalet makes Gabala a good base: you can spend a day out and come back to your own pool and garden. Here are the day trips guests plan most often.",
+      sections: [
+        {
+          h: "Waterfalls and Nohur Lake",
+          p: [
+            "The Yeddi Gözəl (Seven Beauties) waterfalls and Nohur Lake are the most popular nature stops near Gabala. The waterfalls need a short climb, and Nohur Lake, a few kilometres south-east of the town, has catamaran and boat rides and room for a picnic. Together they fit into a relaxed half day. Trails and roads change with the season, so check current conditions before you set out.",
+          ],
+        },
+        {
+          h: "Tufandag by cable car",
+          p: [
+            "The mountain resort is reached by cable car and is worth a day in any season: skiing in winter, views and activities the rest of the year. Check the resort's own channels for opening times and prices.",
+          ],
+        },
+        {
+          h: "Ancient Gabala and Nic village",
+          p: [
+            "Near Chukhur Gabala village you can walk the site of the ancient capital of Caucasian Albania, then continue to Nic, the main village of the Udi people, with old Albanian churches and Udi dishes. Opening times and programmes change, so check before you go.",
+          ],
+        },
+        {
+          h: "Craft villages in Ismayilli",
+          p: [
+            "Villages such as Lahij and Basqal in the neighbouring Ismayilli district are known for traditional crafts and make a quieter, more cultural stop.",
+          ],
+        },
+        {
+          h: "Plan the day",
+          p: [
+            "Leave early, keep layers in the car because mountain weather changes, and tell the owner when you expect to be back. If you prefer not to drive, Area36 can arrange a private driver and tours: you can order on WhatsApp.",
+          ],
+        },
+      ],
+      cta: "Choose a home as your base",
+    },
+    az: {
+      title: "Qəbələdən günlük səfərlər: şəlalələr, Nohur gölü və Tufandağ",
+      metaTitle: "Qəbələdən Günlük Səfərlər | Area36 Bələdçi",
+      description:
+        "Şəlalələr, göl, dağ kurortu və sənətkarlıq kəndləri: Qəbələdəki chalet-dən günlük səfər ideyaları və onları necə planlamaq olar.",
+      intro:
+        "Xüsusi chalet-də qalmaq Qəbələni yaxşı baza edir: bir gün gəzib öz hovuzunuza və bağınıza qayıdırsınız. Qonaqların ən çox planladığı günlük səfərlər bunlardır.",
+      sections: [
+        {
+          h: "Şəlalələr və Nohur gölü",
+          p: [
+            "Yeddi Gözəl şəlaləsi və Nohur gölü Qəbələ yaxınlığında ən məşhur təbiət məkanlarıdır. Şəlalələr qısa dırmanış tələb edir, Nohur gölü isə şəhərdən bir neçə kilometr cənub-şərqdədir və orada katamaran, qayıq gəzintisi və piknik üçün yer var. Birlikdə yarım günlük rahat səfər olur. Yollar və cığırlar fəsillə dəyişir, ona görə yola çıxmazdan əvvəl cari vəziyyəti yoxlayın.",
+          ],
+        },
+        {
+          h: "Kabel yolu ilə Tufandağ",
+          p: [
+            "Dağ kurortuna kabel yolu ilə çatılır və istənilən fəsildə bir gün ayırmağa dəyər: qışda xizək, digər fəsillərdə mənzərə və aktivliklər. İş saatları və qiymətlər üçün kurortun öz kanallarına baxın.",
+          ],
+        },
+        {
+          h: "Qədim Qəbələ və Nic kəndi",
+          p: [
+            "Çuxur Qəbələ kəndi yaxınlığında Qafqaz Albaniyasının qədim paytaxtının yerini gəzə, sonra udilərin əsas yaşayış məskəni olan Nic kəndinə keçib qədim alban kilsələrini görə və udi yeməklərini dada bilərsiniz. İş saatları və proqramlar dəyişir, ona görə getməzdən əvvəl yoxlayın.",
+          ],
+        },
+        {
+          h: "İsmayıllıda sənətkarlıq kəndləri",
+          p: [
+            "Qonşu İsmayıllı rayonundakı Lahıc və Basqal kimi kəndlər ənənəvi sənətkarlığı ilə tanınır və daha sakit, daha mədəni dayanacaq olur.",
+          ],
+        },
+        {
+          h: "Günü planlayın",
+          p: [
+            "Tez çıxın, dağ havası dəyişdiyi üçün maşında əlavə geyim saxlayın və ev sahibinə nə vaxt qayıdacağınızı bildirin. Sürmək istəmirsinizsə, Area36 şəxsi sürücü və tur təşkil edə bilir, WhatsApp ilə sifariş verə bilərsiniz.",
+          ],
+        },
+      ],
+      cta: "Baza kimi ev seçin",
+    },
+    ru: {
+      title: "Однодневные поездки из Габалы: водопады, озеро Нохур и Туфандаг",
+      metaTitle: "Однодневные поездки из Габалы | Путеводитель Area36",
+      description:
+        "Водопады, озеро, горный курорт и ремесленные сёла: идеи однодневных поездок из шале в Габале и как их спланировать.",
+      intro:
+        "Частное шале делает Габалу удобной базой: можно провести день в поездке и вернуться к своему бассейну и саду. Вот однодневные маршруты, которые гости планируют чаще всего.",
+      sections: [
+        {
+          h: "Водопады и озеро Нохур",
+          p: [
+            "Водопады Йеди Гёзель («Семь красавиц») и озеро Нохур — самые популярные природные места рядом с Габалой. К водопадам нужно немного подняться, а озеро Нохур находится в нескольких километрах к юго-востоку от города: там можно покататься на катамаране или лодке и устроить пикник. Вместе это неспешная поездка на полдня. Дороги и тропы зависят от сезона, поэтому перед выездом уточняйте их состояние.",
+          ],
+        },
+        {
+          h: "Туфандаг на канатной дороге",
+          p: [
+            "На горный курорт поднимается канатная дорога, и ему стоит посвятить день в любое время года: зимой лыжи, в остальные сезоны виды и активный отдых. Часы работы и цены смотрите на официальных ресурсах курорта.",
+          ],
+        },
+        {
+          h: "Древняя Габала и село Ниж",
+          p: [
+            "Возле села Чухур-Габала можно пройтись по месту древней столицы Кавказской Албании, а затем поехать в Ниж — главное село удин, где есть старые албанские церкви и блюда удинской кухни. Часы работы и программы меняются, поэтому проверяйте их перед поездкой.",
+          ],
+        },
+        {
+          h: "Ремесленные сёла Исмаиллы",
+          p: [
+            "Сёла соседнего Исмаиллинского района, такие как Лахидж и Басгал, известны традиционными ремёслами и подойдут для более спокойной, культурной остановки.",
+          ],
+        },
+        {
+          h: "Спланируйте день",
+          p: [
+            "Выезжайте рано, держите в машине тёплую одежду: погода в горах меняется, и сообщите владельцу, когда вернётесь. Если вы не хотите садиться за руль, Area36 может организовать личного водителя и туры: заказать можно в WhatsApp.",
+          ],
+        },
+      ],
+      cta: "Выберите дом как базу",
+    },
+  },
+
+  {
+    slug: "transfers-and-tours-in-gabala",
+    en: {
+      title: "Transfers and Tours in Gabala: Airport, Private Driver and Day Trips",
+      metaTitle: "Gabala Transfers, Airport Pickup and Private Driver | Area36",
+      description:
+        "How to get from Baku to Gabala by private transfer, be met at Gabala airport or train station, and keep a driver for your whole stay.",
+      intro:
+        "Without a car, getting around the mountains can be the hardest part of a holiday. Area36 arranges transport so the trip is as easy as the stay. Here is what is available.",
+      sections: [
+        {
+          h: "Transfer between Baku and Gabala",
+          p: [
+            "A driver takes you from Baku to your chalet, or back, in one direction. It is the most comfortable option for a family or group, and you avoid the long drive yourself.",
+          ],
+        },
+        {
+          h: "Pickup at Gabala airport or train station",
+          p: [
+            "If you reach Gabala by plane or train, a driver can meet you at the airport or the train station and take you to your home.",
+          ],
+        },
+        {
+          h: "A private driver for your whole stay",
+          p: [
+            "Instead of one-way rides, a driver can stay with you for the whole stay and take you to the waterfalls, the lake, the mountain resort and restaurants. Extra tours can be added to the private driver package.",
+          ],
+        },
+        {
+          h: "Choosing a vehicle",
+          p: [
+            "A sedan fits 1 to 4 guests, a Mercedes Vito fits 1 to 7 and a Mercedes Sprinter fits 1 to 18, so choose by the size of your group and your luggage.",
+          ],
+        },
+        {
+          h: "How to order",
+          p: [
+            "Prices for each service are on the Tours & Transfers page. Send your dates, number of guests and route on WhatsApp to order.",
+          ],
+        },
+      ],
+      cta: "Choose a home for your stay",
+    },
+    az: {
+      title: "Qəbələdə transfer və turlar: hava limanı, şəxsi sürücü və günlük səfərlər",
+      metaTitle: "Qəbələdə Transfer, Hava Limanından Qarşılama və Sürücü | Area36",
+      description:
+        "Bakıdan Qəbələyə şəxsi transferlə necə getmək, Qəbələ hava limanında və ya qatar stansiyasında qarşılanmaq və bütün istirahət boyu sürücü saxlamaq.",
+      intro:
+        "Avtomobil olmadan dağlarda gəzmək istirahətin ən çətin hissəsi ola bilər. Area36 səyahət istirahət qədər rahat olsun deyə nəqliyyatı təşkil edir. Mövcud xidmətlər bunlardır.",
+      sections: [
+        {
+          h: "Bakı və Qəbələ arasında transfer",
+          p: [
+            "Sürücü sizi Bakıdan chalet-nizə və ya geri bir istiqamətdə aparır. Ailə və qrup üçün ən rahat variantdır, uzun yolu özünüz sürmürsünüz.",
+          ],
+        },
+        {
+          h: "Qəbələ hava limanında və ya qatar stansiyasında qarşılama",
+          p: [
+            "Qəbələyə təyyarə və ya qatarla gəlirsinizsə, sürücü sizi hava limanında və ya qatar stansiyasında qarşılayıb evinizə çatdıra bilər.",
+          ],
+        },
+        {
+          h: "Bütün istirahət boyu şəxsi sürücü",
+          p: [
+            "Birtərəfli getmələr əvəzinə sürücü bütün istirahət boyu sizinlə qala və sizi şəlalələrə, gölə, dağ kurortuna və restoranlara apara bilər. Şəxsi sürücü paketinə əlavə turlar da əlavə oluna bilər.",
+          ],
+        },
+        {
+          h: "Nəqliyyat vasitəsini seçmək",
+          p: [
+            "Sedan 1-dən 4-ə qədər, Mercedes Vito 1-dən 7-yə qədər, Mercedes Sprinter isə 1-dən 18-ə qədər qonaq tutur, ona görə qrupunuzun ölçüsünə və baqajınıza görə seçin.",
+          ],
+        },
+        {
+          h: "Necə sifariş etmək olar",
+          p: [
+            "Hər xidmətin qiyməti Tur və Transfer səhifəsindədir. Sifariş üçün WhatsApp-da tarixləri, qonaq sayını və marşrutu göndərin.",
+          ],
+        },
+      ],
+      cta: "İstirahətiniz üçün ev seçin",
+    },
+    ru: {
+      title: "Трансферы и туры в Габале: аэропорт, личный водитель и поездки на день",
+      metaTitle: "Трансфер в Габале, встреча в аэропорту и личный водитель | Area36",
+      description:
+        "Как добраться из Баку в Габалу частным трансфером, как вас встретят в аэропорту или на ж/д станции Габалы и как оставить водителя на весь отдых.",
+      intro:
+        "Без машины передвижение по горам может оказаться самой сложной частью отпуска. Area36 организует транспорт, чтобы поездка была такой же лёгкой, как и отдых. Вот что доступно.",
+      sections: [
+        {
+          h: "Трансфер между Баку и Габалой",
+          p: [
+            "Водитель отвезёт вас из Баку к шале или обратно в одну сторону. Это самый удобный вариант для семьи или компании, при этом вам не нужно самим вести машину по длинной дороге.",
+          ],
+        },
+        {
+          h: "Встреча в аэропорту или на ж/д станции Габалы",
+          p: [
+            "Если вы приезжаете в Габалу самолётом или поездом, водитель может встретить вас в аэропорту или на ж/д станции и отвезти к дому.",
+          ],
+        },
+        {
+          h: "Личный водитель на весь отдых",
+          p: [
+            "Вместо поездок в одну сторону водитель может оставаться с вами весь отдых и возить вас к водопадам, на озеро, на горный курорт и в рестораны. К пакету с личным водителем можно добавить дополнительные туры.",
+          ],
+        },
+        {
+          h: "Выбор автомобиля",
+          p: [
+            "Седан вмещает от 1 до 4 гостей, Mercedes Vito — от 1 до 7, Mercedes Sprinter — от 1 до 18, поэтому выбирайте по размеру компании и количеству багажа.",
+          ],
+        },
+        {
+          h: "Как заказать",
+          p: [
+            "Цены на каждую услугу указаны на странице «Туры и трансферы». Для заказа отправьте в WhatsApp даты, число гостей и маршрут.",
+          ],
+        },
+      ],
+      cta: "Выберите дом для отдыха",
+    },
+  },
+
+  {
+    slug: "gabala-history-chukhur-gabala-and-nic",
+    en: {
+      title: "History and Culture in Gabala: Ancient Gabala, Nic and the Udi People",
+      metaTitle: "Gabala History and Culture: Ancient Gabala and Nic | Area36",
+      description:
+        "The ancient capital of Caucasian Albania, the village of Nic and the Udi community: where to find Gabala's history and how to add it to your stay.",
+      intro:
+        "Gabala is known for nature, but it is also one of the oldest settlements in Azerbaijan. If you want to add some history to a mountain holiday, these are the places to look at.",
+      sections: [
+        {
+          h: "Ancient Gabala in Chukhur Gabala village",
+          p: [
+            "The site of the ancient city lies near Chukhur Gabala village. It was once the capital of Caucasian Albania and is described as about 2,500 years old. Excavations here have uncovered parts of city walls, pottery and other everyday objects.",
+            "Walking the site gives a feel for how old the settlement is. It works best as a short, quiet stop rather than a full-day plan.",
+          ],
+        },
+        {
+          h: "Nic village and the Udi people",
+          p: [
+            "Nic is the main village of the Udis, a small community regarded as descendants of the ancient Albanians. Visitors come to see old Albanian churches, to try Udi dishes and to hear the community's history from local people.",
+          ],
+        },
+        {
+          h: "The Udi Centre",
+          p: [
+            "The Azerbaijan Udi centre presents the history and culture of the community to visitors. Activities such as workshops, food presentations and guided visits have been offered there, so check what is available when you plan your trip.",
+          ],
+        },
+        {
+          h: "How to fit it into a stay",
+          p: [
+            "History stops pair well with a relaxed day: a morning at the site or in Nic, a late lunch, and the afternoon back at your chalet. Opening times and programmes change, so check before you go, and ask us on WhatsApp if you would like a driver for the day.",
+          ],
+        },
+      ],
+      cta: "Choose a home for your stay",
+    },
+    az: {
+      title: "Qəbələdə tarix və mədəniyyət: Qədim Qəbələ, Nic və udilər",
+      metaTitle: "Qəbələ Tarixi və Mədəniyyəti: Qədim Qəbələ və Nic | Area36",
+      description:
+        "Qafqaz Albaniyasının qədim paytaxtı, Nic kəndi və udi icması: Qəbələnin tarixini harada görmək olar və səfərinizə necə əlavə etmək olar.",
+      intro:
+        "Qəbələ təbiəti ilə tanınır, amma eyni zamanda Azərbaycanın ən qədim yaşayış məskənlərindən biridir. Dağ istirahətinə bir az tarix əlavə etmək istəyirsinizsə, baxmaq üçün məkanlar bunlardır.",
+      sections: [
+        {
+          h: "Çuxur Qəbələ kəndində Qədim Qəbələ",
+          p: [
+            "Qədim şəhərin yeri Çuxur Qəbələ kəndi yaxınlığındadır. O, vaxtilə Qafqaz Albaniyasının paytaxtı olub və təxminən 2500 illik tarixə malik olduğu bildirilir. Burada aparılan qazıntılar şəhər divarlarının hissələrini, saxsı qabları və digər məişət əşyalarını üzə çıxarıb.",
+            "Ərazini gəzmək məskənin nə qədər qədim olduğunu hiss etməyə kömək edir. Bir günlük plan kimi yox, qısa və sakit dayanacaq kimi daha yaxşı uyğun gəlir.",
+          ],
+        },
+        {
+          h: "Nic kəndi və udilər",
+          p: [
+            "Nic qədim albanların davamçıları sayılan kiçik udi icmasının əsas yaşayış məntəqəsidir. Ziyarətçilər qədim alban kilsələrini görmək, udi yeməklərini dadmaq və icmanın tarixini yerli sakinlərdən eşitmək üçün gəlir.",
+          ],
+        },
+        {
+          h: "Udi ocağı",
+          p: [
+            "Azərbaycan Udi ocağı icmanın tarixini və mədəniyyətini ziyarətçilərə təqdim edir. Orada ustad dərsləri, yemək təqdimatları və ekskursiyalar təklif olunub, ona görə səfəri planlayanda hazırkı proqrama baxın.",
+          ],
+        },
+        {
+          h: "Qalmağınıza necə əlavə etmək olar",
+          p: [
+            "Tarixi məkanlar rahat bir günlə yaxşı uyğun gəlir: səhər abidədə və ya Nicdə, gec nahar, günortadan sonra isə yenidən chalet-də. İş saatları və proqramlar dəyişir, ona görə getməzdən əvvəl yoxlayın. Bir günlük sürücü istəsəniz, WhatsApp-da bizdən soruşun.",
+          ],
+        },
+      ],
+      cta: "İstirahətiniz üçün ev seçin",
+    },
+    ru: {
+      title: "История и культура Габалы: древняя Габала, Ниж и удины",
+      metaTitle: "История и культура Габалы: древняя Габала и Ниж | Area36",
+      description:
+        "Древняя столица Кавказской Албании, село Ниж и община удин: где в Габале искать историю и как добавить её к отдыху.",
+      intro:
+        "Габала известна природой, но это и одно из древнейших поселений Азербайджана. Если хочется добавить к горному отдыху немного истории, вот места, на которые стоит посмотреть.",
+      sections: [
+        {
+          h: "Древняя Габала у села Чухур-Габала",
+          p: [
+            "Место древнего города находится возле села Чухур-Габала. Когда-то это была столица Кавказской Албании, возраст поселения оценивают примерно в 2500 лет. Раскопки здесь открыли части городских стен, керамику и другие предметы быта.",
+            "Прогулка по территории помогает почувствовать, насколько древним было это поселение. Лучше всего это подходит как короткая спокойная остановка, а не как план на целый день.",
+          ],
+        },
+        {
+          h: "Село Ниж и удины",
+          p: [
+            "Ниж — главное село удин, небольшой общины, которую считают потомками древних албан. Сюда приезжают, чтобы увидеть старые албанские церкви, попробовать блюда удин и услышать историю общины от местных жителей.",
+          ],
+        },
+        {
+          h: "Удинский центр",
+          p: [
+            "Азербайджанский удинский центр знакомит гостей с историей и культурой общины. Там предлагали мастер-классы, презентации кухни и экскурсии, поэтому при планировании поездки уточняйте актуальную программу.",
+          ],
+        },
+        {
+          h: "Как вписать это в отдых",
+          p: [
+            "Исторические места хорошо сочетаются со спокойным днём: утро на месте раскопок или в Нидже, поздний обед, а во второй половине дня — снова в шале. Часы работы и программы меняются, поэтому проверяйте их перед поездкой, а если хотите водителя на день, спросите нас в WhatsApp.",
+          ],
+        },
+      ],
+      cta: "Выберите дом для отдыха",
+    },
+  },
+
+  {
+    slug: "gabaland-family-fun-in-gabala",
+    en: {
+      title: "Gabaland and Family Fun in Gabala",
+      metaTitle: "Gabaland and Things to Do with Kids in Gabala | Area36",
+      description:
+        "Rides, water attractions, a small zoo and lake boats: what to do in Gabala with children, and how to combine it with a stay in a private chalet.",
+      sections: [
+        {
+          h: "Gabaland amusement park",
+          p: [
+            "Gabaland is an open-air amusement park built for families. It has carousels and other rides, water attractions, electronic game halls and a small zoo, plus restaurants and cafés on site.",
+            "Plan it as a full day out and check the park's own channels for current opening times and prices.",
+          ],
+        },
+        {
+          h: "Boats on Nohur Lake",
+          p: [
+            "Nohur Lake is a short drive south-east of the town and is surrounded by forest. You can take a catamaran or a small boat on the water, and there is room around the shore for a picnic.",
+          ],
+        },
+        {
+          h: "Cable car at Tufandag",
+          p: [
+            "Children usually enjoy the cable-car ride at the mountain resort, and the resort has restaurants, cafés and entertainment, so it is easy to spend a day there outside the ski season too.",
+          ],
+        },
+        {
+          h: "Balance active days with rest",
+          p: [
+            "Many families alternate: one day out, one day at the chalet with the pool and the garden. Pick a home with a pool that matches your season, and check the live calendar for your dates.",
+          ],
+        },
+      ],
+      cta: "Family homes in Gabala",
+    },
+    az: {
+      title: "Qəbələnd və Qəbələdə ailə əyləncəsi",
+      metaTitle: "Qəbələnd və Qəbələdə Uşaqlarla Nə Etməli | Area36",
+      description:
+        "Attraksionlar, su əyləncələri, kiçik zoopark və göl qayıqları: Qəbələdə uşaqlarla nə etməli və bunu xüsusi chalet-də qalmaqla necə birləşdirmək olar.",
+      sections: [
+        {
+          h: "Qəbələnd əyləncə parkı",
+          p: [
+            "Qəbələnd ailələr üçün nəzərdə tutulmuş açıq hava əyləncə parkıdır. Orada karusellər və digər attraksionlar, su əyləncələri, elektron oyun salonları və kiçik zoopark, ərazidə isə restoran və kafelər var.",
+            "Onu tam gün planı kimi qurun, cari iş saatları və qiymətlər üçün parkın öz kanallarına baxın.",
+          ],
+        },
+        {
+          h: "Nohur gölündə qayıq gəzintisi",
+          p: [
+            "Nohur gölü şəhərdən cənub-şərqə doğru qısa məsafədədir və meşə ilə əhatə olunub. Göldə katamaran və ya kiçik qayıqla gəzmək olar, sahil boyu piknik üçün də yer var.",
+          ],
+        },
+        {
+          h: "Tufandağda kabel yolu",
+          p: [
+            "Uşaqlar adətən dağ kurortunda kabel yolu ilə qalxmağı sevir, kurortda restoran, kafe və əyləncə də var, ona görə xizək mövsümündən kənarda da orada bir gün keçirmək asandır.",
+          ],
+        },
+        {
+          h: "Aktiv günləri istirahətlə balanslaşdırın",
+          p: [
+            "Çox ailə növbələşdirir: bir gün səfər, bir gün chalet-də hovuz və bağ. Mövsümünüzə uyğun hovuzu olan ev seçin və tarixləriniz üçün canlı təqvimə baxın.",
+          ],
+        },
+      ],
+      cta: "Qəbələdə ailə evləri",
+    },
+    ru: {
+      title: "Габаланд и семейный отдых в Габале",
+      metaTitle: "Габаланд и чем заняться с детьми в Габале | Area36",
+      description:
+        "Аттракционы, водные развлечения, небольшой зоопарк и лодки на озере: чем заняться в Габале с детьми и как сочетать это с отдыхом в частном шале.",
+      sections: [
+        {
+          h: "Парк развлечений Габаланд",
+          p: [
+            "Габаланд — парк развлечений под открытым небом, рассчитанный на семьи. Там есть карусели и другие аттракционы, водные развлечения, залы электронных игр и небольшой зоопарк, а также рестораны и кафе на территории.",
+            "Планируйте на него целый день, а актуальные часы работы и цены смотрите на официальных ресурсах парка.",
+          ],
+        },
+        {
+          h: "Лодки на озере Нохур",
+          p: [
+            "Озеро Нохур находится недалеко от города, к юго-востоку, и окружено лесом. На воде можно прокатиться на катамаране или небольшой лодке, а на берегу есть место для пикника.",
+          ],
+        },
+        {
+          h: "Канатная дорога на Туфандаге",
+          p: [
+            "Детям обычно нравится подъём на канатной дороге на горном курорте. Там есть рестораны, кафе и развлечения, поэтому день можно провести и вне лыжного сезона.",
+          ],
+        },
+        {
+          h: "Чередуйте активные дни и отдых",
+          p: [
+            "Многие семьи чередуют: день в поездке, день в шале у бассейна и в саду. Выберите дом с бассейном, подходящим вашему сезону, и проверьте актуальный календарь на ваши даты.",
+          ],
+        },
+      ],
+      cta: "Семейные дома в Габале",
+    },
+  },
+
+  {
+    slug: "lavender-fields-in-gabala",
+    en: {
+      title: "Lavender Fields in Gabala: When to Go and What to See",
+      metaTitle: "Lavender Fields in Gabala, Azerbaijan | Area36",
+      description:
+        "When the lavender blooms near Gabala, what a visit is like, and how to combine it with waterfalls, the lake and a stay in a private chalet.",
+      intro:
+        "For many visitors, the lavender is a reason to come in early summer. Here is what to expect and how to fit it into a stay.",
+      sections: [
+        {
+          h: "When the lavender blooms",
+          p: [
+            "The lavender usually flowers in June and July, when the fields turn purple. Timing depends on the weather each year, so confirm before you plan a trip around it.",
+          ],
+        },
+        {
+          h: "The Essenso lavender field",
+          p: [
+            "The Essenso lavender field is a popular stop for photos, walks between the rows and lavender-based products. It suits couples, photographers and anyone looking for a calm, colourful outing.",
+          ],
+        },
+        {
+          h: "Make it part of a longer stay",
+          p: [
+            "The lavender season overlaps with early summer, a good time for the Yeddi Gözəl waterfalls and Nohur Lake. Go in the morning or late afternoon for softer light and cooler air.",
+          ],
+        },
+        {
+          h: "Where to stay",
+          p: [
+            "Early summer is popular, so book early for weekends. A house with a pool and a garden lets you rest between outings, and the live calendar on each home page shows what is free.",
+          ],
+        },
+      ],
+      cta: "Choose a home for your dates",
+    },
+    az: {
+      title: "Qəbələdə lavanda sahələri: nə vaxt getmək və nələri görmək",
+      metaTitle: "Qəbələdə Lavanda Sahələri | Area36",
+      description:
+        "Qəbələ yaxınlığında lavanda nə vaxt açır, ziyarət necə olur və onu şəlalələr, göl və xüsusi chalet-də qalmaqla necə birləşdirmək olar.",
+      intro:
+        "Bir çox qonaq üçün lavanda yayın əvvəlində gəlmək səbəbidir. Nələri gözləmək lazım olduğunu və səfərə necə əlavə etməyi burada görürsünüz.",
+      sections: [
+        {
+          h: "Lavanda nə vaxt açır",
+          p: [
+            "Lavanda adətən iyun və iyul aylarında çiçək açır, bu zaman sahələr bənövşəyi rəngə bürünür. Vaxt hər il havadan asılıdır, ona görə səfəri planlamazdan əvvəl dəqiqləşdirin.",
+          ],
+        },
+        {
+          h: "Essenso lavanda sahəsi",
+          p: [
+            "Essenso lavanda sahəsi şəkil çəkmək, cərgələr arasında gəzmək və lavanda əsaslı məhsullar üçün məşhur dayanacaqdır. Cütlüklər, fotoqraflar və sakit, rəngarəng gəzinti axtaranlar üçün uyğundur.",
+          ],
+        },
+        {
+          h: "Bunu daha uzun istirahətin bir hissəsi edin",
+          p: [
+            "Lavanda mövsümü yayın əvvəli ilə üst-üstə düşür, bu da Yeddi Gözəl şəlaləsi və Nohur gölü üçün yaxşı vaxtdır. Daha yumşaq işıq və sərin hava üçün səhər və ya günortadan sonra gedin.",
+          ],
+        },
+        {
+          h: "Harada qalmaq olar",
+          p: [
+            "Yayın əvvəli məşhurdur, ona görə həftəsonları üçün əvvəlcədən rezerv edin. Hovuzu və bağı olan ev gəzintilər arasında dincəlməyə imkan verir, hər ev səhifəsindəki canlı təqvim boş günləri göstərir.",
+          ],
+        },
+      ],
+      cta: "Tarixləriniz üçün ev seçin",
+    },
+    ru: {
+      title: "Лавандовые поля в Габале: когда ехать и что посмотреть",
+      metaTitle: "Лавандовые поля в Габале, Азербайджан | Area36",
+      description:
+        "Когда цветёт лаванда около Габалы, как проходит посещение и как совместить его с водопадами, озером и отдыхом в частном шале.",
+      intro:
+        "Для многих гостей лаванда — повод приехать в начале лета. Вот чего ждать и как вписать это в отдых.",
+      sections: [
+        {
+          h: "Когда цветёт лаванда",
+          p: [
+            "Лаванда обычно цветёт в июне и июле, когда поля становятся фиолетовыми. Сроки зависят от погоды каждый год, поэтому уточняйте их, прежде чем планировать поездку.",
+          ],
+        },
+        {
+          h: "Лавандовое поле Essenso",
+          p: [
+            "Лавандовое поле Essenso — популярная остановка для фотографий, прогулок между рядами и покупки продукции из лаванды. Оно подойдёт парам, фотографам и всем, кто ищет спокойную и красочную прогулку.",
+          ],
+        },
+        {
+          h: "Сделайте это частью более долгого отдыха",
+          p: [
+            "Сезон лаванды совпадает с началом лета, а это хорошее время для водопадов Йеди Гёзель и озера Нохур. Приезжайте утром или во второй половине дня: свет мягче, а воздух прохладнее.",
+          ],
+        },
+        {
+          h: "Где остановиться",
+          p: [
+            "Начало лета популярно, поэтому выходные бронируйте заранее. Дом с бассейном и садом позволяет отдыхать между поездками, а актуальный календарь на странице каждого дома показывает свободные даты.",
+          ],
+        },
+      ],
+      cta: "Выберите дом на ваши даты",
     },
   }
 );
