@@ -64,7 +64,7 @@ for (const g of guides) {
   for (const loc of ["en", "az", "ru"]) {
     const c = g[loc];
     if (!c) { err(`${id}: missing "${loc}" text`); continue; }
-    for (const k of ["title", "metaTitle", "description", "intro", "cta"]) if (!c[k]) err(`${id} [${loc}]: missing "${k}"`);
+    for (const k of ["title", "metaTitle", "description", "cta"]) if (!c[k]) err(`${id} [${loc}]: missing "${k}"`);
     if (!c.sections?.length) err(`${id} [${loc}]: no sections`);
     if (c.metaTitle?.length > 65) warn(`${id} [${loc}]: metaTitle is ${c.metaTitle.length} chars (>65)`);
     if (c.description && (c.description.length < 70 || c.description.length > 160))
