@@ -115,8 +115,6 @@ export default async function GuidePage({ params }) {
         </nav>
 
         <div className="space-y-10 text-gray-700 leading-relaxed">
-          {c.intro && <p className="max-w-3xl text-xl text-gray-800">{c.intro}</p>}
-
           <div className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
             {c.sections.map((s) => (
               <section key={s.h} className="border-t border-[#e0dcd4] py-6 sm:py-8">
