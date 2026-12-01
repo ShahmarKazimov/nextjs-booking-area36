@@ -1444,6 +1444,133 @@ guides.push(
       ],
       cta: "Выберите дом на ваши даты",
     },
+  },
+
+  {
+    slug: "what-to-eat-in-gabala",
+    en: {
+      title: "What to Eat in Gabala: Local Dishes and Food Ideas",
+      metaTitle: "What to Eat in Gabala, Azerbaijan | Area36",
+      description:
+        "Piti, qutab, dolma, grilled kebab, mountain fish and fruit from the orchards: what to eat in Gabala, and how to enjoy it at a private chalet.",
+      intro:
+        "Food is a big part of a stay in the mountains. Here are the dishes worth trying in Gabala and some simple ways to enjoy them.",
+      sections: [
+        {
+          h: "Dishes to try",
+          p: [
+            "Azerbaijani cuisine is built on fresh herbs, lamb, vegetables and slow cooking. Look for piti (a lamb and chickpea stew served in a clay pot), qutab (thin flatbread filled with herbs, meat or pumpkin), dolma, plov and grilled kebab. Many menus also offer dushbara, small dumplings in broth.",
+          ],
+        },
+        {
+          h: "Mountain and orchard flavours",
+          p: [
+            "The Gabala area is green and known for fruit and nut orchards, so seasonal fruit, jam, honey and hazelnuts are easy to find. Rivers in the northern mountains also make fish a common choice on local menus. Ask what is fresh that day.",
+          ],
+        },
+        {
+          h: "Tea and the table",
+          p: [
+            "Meals usually end with black tea, often served with jam. Dishes are made for sharing, so order a few and pass them around. Portions are generous, which suits groups and families.",
+          ],
+        },
+        {
+          h: "Cook and eat at your chalet",
+          p: [
+            "A private chalet with a garden lets you grill outside, buy fruit and bread at a local market on the way, and eat slowly with your group. It is a relaxed alternative to going out for every meal, especially with children.",
+          ],
+        },
+        {
+          h: "Practical tips",
+          p: [
+            "Restaurants and shops can change their hours by season, so check before you go. If you have dietary needs, say so when ordering. For stocking up, buy groceries in town before settling into your chalet.",
+          ],
+        },
+      ],
+      cta: "Find a chalet with a garden",
+    },
+    az: {
+      title: "Qəbələdə nə yemək: yerli yeməklər və yemək ideyaları",
+      metaTitle: "Qəbələdə Nə Yemək | Area36",
+      description:
+        "Piti, qutab, dolma, kabab, dağ balığı və bağ meyvələri: Qəbələdə nə yemək və bunu xüsusi chalet-də necə dadmaq olar.",
+      intro:
+        "Dağda istirahətin böyük hissəsi yeməkdir. Qəbələdə dadmağa dəyən yeməklər və onlardan zövq almağın sadə yolları burada.",
+      sections: [
+        {
+          h: "Dadmağa dəyən yeməklər",
+          p: [
+            "Azərbaycan mətbəxi təzə göyərti, quzu əti, tərəvəz və yavaş bişirmə üzərində qurulub. Piti (küpdə bişən quzu və noxud yeməyi), qutab (göyərti, ət və ya balqabaqla doldurulmuş nazik xəmir yeməyi), dolma, plov və kabab axtarın. Bir çox menyuda həm də düşbərə, yəni bulyonda kiçik xəmir yeməyi olur.",
+          ],
+        },
+        {
+          h: "Dağ və bağ dadları",
+          p: [
+            "Qəbələ ətrafı yaşıldır və meyvə, fındıq bağları ilə tanınır, ona görə mövsümi meyvə, mürəbbə, bal və fındıq asanlıqla tapılır. Şimal dağlarındakı çaylar balığı da yerli menyularda geniş yayılmış seçim edir. O gün nəyin təzə olduğunu soruşun.",
+          ],
+        },
+        {
+          h: "Çay və süfrə",
+          p: [
+            "Yeməklər adətən qara çayla bitir, çox vaxt mürəbbə ilə verilir. Yeməklər paylaşmaq üçündür, ona görə bir neçəsini sifariş edib birlikdə yeyin. Porsiyalar böyükdür və bu, qrup və ailələr üçün əlverişlidir.",
+          ],
+        },
+        {
+          h: "Chalet-də bişirin və yeyin",
+          p: [
+            "Bağı olan xüsusi chalet həyətdə manqalda bişirməyə, yolüstü yerli bazardan meyvə və çörək almağa və qrupunuzla tələsmədən yeməyə imkan verir. Xüsusilə uşaqlarla hər yeməyə çölə çıxmağa rahat alternativdir.",
+          ],
+        },
+        {
+          h: "Praktik məsləhətlər",
+          p: [
+            "Restoran və mağazaların iş saatları mövsümə görə dəyişə bilər, gedməzdən əvvəl yoxlayın. Pəhriz tələbləriniz varsa, sifariş edərkən deyin. Ərzaq almaq üçün chalet-yə yerləşməzdən əvvəl şəhərdən alış-veriş edin.",
+          ],
+        },
+      ],
+      cta: "Bağı olan chalet tapın",
+    },
+    ru: {
+      title: "Что поесть в Габале: местные блюда и идеи",
+      metaTitle: "Что поесть в Габале, Азербайджан | Area36",
+      description:
+        "Пити, кутабы, долма, шашлык, горная рыба и фрукты из садов: что поесть в Габале и как насладиться этим в частном шале.",
+      intro:
+        "Еда — большая часть отдыха в горах. Вот блюда, которые стоит попробовать в Габале, и простые способы ими насладиться.",
+      sections: [
+        {
+          h: "Что попробовать",
+          p: [
+            "Азербайджанская кухня строится на свежей зелени, баранине, овощах и неспешном приготовлении. Ищите пити (суп из баранины с нутом в глиняном горшочке), кутабы (тонкие лепёшки с зеленью, мясом или тыквой), долму, плов и шашлык. Во многих меню есть и душбара — маленькие пельмени в бульоне.",
+          ],
+        },
+        {
+          h: "Вкусы гор и садов",
+          p: [
+            "Окрестности Габалы зелёные и известны плодовыми и ореховыми садами, поэтому сезонные фрукты, варенье, мёд и фундук найти легко. Реки северных гор делают рыбу частым выбором в местных меню. Спросите, что свежее сегодня.",
+          ],
+        },
+        {
+          h: "Чай и застолье",
+          p: [
+            "Трапеза обычно заканчивается чёрным чаем, часто с вареньем. Блюда рассчитаны на то, чтобы делиться, поэтому закажите несколько и пробуйте вместе. Порции большие, что удобно для компаний и семей.",
+          ],
+        },
+        {
+          h: "Готовьте и ешьте в шале",
+          p: [
+            "Частное шале с садом позволяет жарить на мангале во дворе, по дороге купить фрукты и хлеб на местном рынке и неспешно поужинать в своей компании. Это спокойная альтернатива походам в ресторан на каждый приём пищи, особенно с детьми.",
+          ],
+        },
+        {
+          h: "Практические советы",
+          p: [
+            "Часы работы ресторанов и магазинов могут меняться по сезонам, проверяйте перед выходом. Если у вас есть диетические требования, скажите об этом при заказе. Продукты лучше закупить в городе до заселения в шале.",
+          ],
+        },
+      ],
+      cta: "Найдите шале с садом",
+    },
   }
 );
 
