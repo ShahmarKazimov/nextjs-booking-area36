@@ -15,9 +15,9 @@ export async function generateMetadata({ params }) {
   });
 
   const description = pick(locale, {
-    en: "Book heated-pool villas and mountain-view chalets for rent in Gabala, Azerbaijan. Choose Royal Chalet, Family Chalet, Golden Loft and more with Area36.",
-    az: "Qəbələdə hovuzlu, dağ mənzərəli villa və chalet-lərin günlük kirayəsi. Area36 ilə Royal Chalet, Family Chalet, Golden Loft və digər evləri seçin, WhatsApp ilə rezerv edin.",
-    ru: "Аренда вилл с подогреваемым бассейном и шале с видом на горы в Габале, Азербайджан. Royal Chalet, Family Chalet, Golden Loft и другие дома Area36. Бронирование онлайн и через WhatsApp.",
+    en: `Private villas & chalets for rent in Gabala, Azerbaijan: heated pools, mountain views, daily rates. Compare ${homes.length} homes and book direct with Area36.`,
+    az: `Qəbələdə günlük kirayə villa və chalet: hovuz, dağ mənzərəsi, ailə və qrup üçün. ${homes.length} ev arasından seçin, birbaşa Area36-da rezerv edin.`,
+    ru: `Аренда вилл и шале в Габале: подогреваемый бассейн, вид на горы, посуточно. ${homes.length} домов на выбор, бронирование напрямую в Area36.`,
   });
 
   return {
