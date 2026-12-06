@@ -14,6 +14,7 @@ const slugRedirects = [
   ["qafqaz-royal-chalet", "area36-royal-chalet"],
   ["qafqaz-magnolia-harmony", "area36-magnolia-harmony"],
   // Məzmunu dəyişən səhifə → ən yaxın alternativ
+  ["area36-modern-harmony", "qafqaz-riverside-chalet"],
   ["qafqaz-modern-harmony", "qafqaz-riverside-chalet"],
 ];
 
